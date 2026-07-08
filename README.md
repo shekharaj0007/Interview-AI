@@ -2,6 +2,35 @@
 
 **For students:** Practice real mock interviews with AI. The AI asks questions, you reply by **voice or text**, and get instant feedback plus a scorecard.
 
+# 📸 Application Screenshots
+
+## 📊 Dashboard
+
+![Dashboard](assets/DASHBOARD.png)
+
+---
+
+## ⚙️ Mock Interview Setup
+
+![Mock Interview Setup](assets/MOCK%20INTERVIEW%20SETUP.png)
+
+---
+
+## 🎤 Live Mock Interview
+
+![Mock Interview](assets/mock%20interview.png)
+
+---
+
+## 📈 Performance Report
+
+![Performance Report](assets/Performance%20Report.png)
+
+---
+
+
+
+
 ## Features
 
 - **AI Interviewer** — asks 5 questions one-by-one (Technical, HR, or Behavioral)
